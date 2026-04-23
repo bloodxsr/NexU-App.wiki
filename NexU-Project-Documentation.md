@@ -91,4 +91,5 @@ NEXU is proprietary software. Strictly for private use only. Unauthorized copyin
 for more info look at the docs folder it got all the information
 
 <img width="995" height="1280" alt="NEXU" src="https://github.com/user-attachments/assets/f58d57f6-4473-4b8b-bace-73e91bf5ba6a" />
- in
+
+from team Xena-devs
