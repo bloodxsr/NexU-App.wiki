@@ -1,5 +1,9 @@
 This wiki provides a comprehensive technical overview of the NexU ERP platform, including architecture, data management, and UI design standards.
 
+<p align="center">
+  <img src="NEXU.png" alt="Description" width="200">
+</p>
+
 ---
 
 ## 1. Architecture Overview
@@ -89,7 +93,5 @@ During startup, the Rust backend performs the following:
 NEXU is proprietary software. Strictly for private use only. Unauthorized copying, distribution, or reverse engineering of the frontend or backend logic is strictly prohibited and will lead to legal consequences.
 
 for more info look at the docs folder it got all the information
-
-<img width="995" height="1280" alt="NEXU" src="https://github.com/user-attachments/assets/f58d57f6-4473-4b8b-bace-73e91bf5ba6a" />
 
 from team Xena-devs
