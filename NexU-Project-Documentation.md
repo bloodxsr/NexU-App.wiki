@@ -1,9 +1,5 @@
 This wiki provides a comprehensive technical overview of the NexU ERP platform, including architecture, data management, and UI design standards.
 
-<p align="center">
-  <img src="NEXU.png" alt="Description" width="200">
-</p>
-
 ---
 
 ## 1. Architecture Overview
